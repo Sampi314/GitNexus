@@ -18,8 +18,8 @@
     "@langchain/ollama": "^1.2.0",
     "@langchain/openai": "^1.2.2",
     "@sigma/edge-curve": "^3.1.0",
-    "@tailwindcss/vite": "^4.1.18",
-    "axios": "^1.13.2",
+    "@tailwindcss/vite": "^4.3.2",
+    "axios": "^1.16.0",
     "buffer": "^6.0.3",
     "comlink": "^4.4.2",
     "d3": "^7.9.0",
@@ -37,7 +37,7 @@
     "langchain": "^1.2.10",
     "lru-cache": "^11.2.4",
     "lucide-react": "^0.562.0",
-    "mermaid": "^11.12.2",
+    "mermaid": "^11.15.0",
     "minisearch": "^7.2.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -47,9 +47,9 @@
     "remark-gfm": "^4.0.1",
     "sigma": "^3.0.2",
     "tailwindcss": "^4.1.18",
-    "uuid": "^13.0.0",
+    "uuid": "^14.0.0",
     "vite-plugin-top-level-await": "^1.6.0",
-    "vite-plugin-wasm": "^3.5.0",
+    "vite-plugin-wasm": "^3.6.0",
     "web-tree-sitter": "^0.20.8",
     "zod": "^3.25.76"
   },
@@ -61,10 +61,10 @@
     "@types/react-dom": "^18.3.0",
     "@types/react-syntax-highlighter": "^15.5.13",
     "@vercel/node": "^5.5.16",
-    "@vitejs/plugin-react": "^5.1.0",
+    "@vitejs/plugin-react": "^5.2.0",
     "tree-sitter-wasms": "^0.1.13",
     "typescript": "^5.4.5",
-    "vite": "^5.2.0",
-    "vite-plugin-static-copy": "^3.1.4"
+    "vite": "^8.1.4",
+    "vite-plugin-static-copy": "^3.4.0"
   }
 }
